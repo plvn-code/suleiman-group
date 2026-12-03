@@ -1,0 +1,738 @@
+{
+ "products": [
+  {
+   "slug": "dver-frezerovka",
+   "cat": "doors",
+   "fabric": "mdf",
+   "name": {
+    "ru": "Дверь с фрезеровкой и золотыми молдингами"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Натуральный шпон",
+    "Крашеный МДФ",
+    "Эко-шпон"
+   ],
+   "lead": {
+    "ru": "Изготавливаем двери любой сложности: фрезеровка на станке, покраска и декоративные вставки. Доставка по всему Казахстану."
+   },
+   "details": [
+    {
+     "ru": "Двери любой сложности"
+    },
+    {
+     "ru": "Доставка по всему Казахстану"
+    }
+   ],
+   "colors": [
+    {
+     "id": "taupe",
+     "name": {
+      "ru": "Тауп с золотом"
+     },
+     "hex": "#b3a796",
+     "photos": [
+      "DfP7vyAPFdK_f6",
+      "DfP7vyAPFdK_f7",
+      "DfP7vyAPFdK_f5",
+      "DfP7vyAPFdK_f4"
+     ]
+    }
+   ],
+   "photos": [
+    "DfP7vyAPFdK_f6",
+    "DfP7vyAPFdK_f7",
+    "DfP7vyAPFdK_f5",
+    "DfP7vyAPFdK_f4"
+   ],
+   "source": "DfP7vyAPFdK",
+   "date": "2026-11-04",
+   "isNew": false
+  },
+  {
+   "slug": "dver-skrytogo-montazha-elochka",
+   "cat": "doors",
+   "fabric": "veneer",
+   "name": {
+    "ru": "Дверь скрытого монтажа «Ёлочка»"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Натуральный шпон дуба"
+   ],
+   "lead": {
+    "ru": "Дверь скрытого монтажа из натурального шпона дуба с рисунком «ёлочка» — без наличников, в одной плоскости со стеной. Изготовим по вашим размерам."
+   },
+   "details": [
+    {
+     "ru": "Скрытый монтаж, без наличников"
+    },
+    {
+     "ru": "Любые размеры"
+    },
+    {
+     "ru": "Оптовые цены — от 120 000 ₸, замер и доставка бесплатно"
+    }
+   ],
+   "colors": [
+    {
+     "id": "oak",
+     "name": {
+      "ru": "Дуб"
+     },
+     "hex": "#9c7a3e",
+     "photos": [
+      "DdwZbU6o1mK_f2",
+      "DdwZbU6o1mK_f7",
+      "DdwZbU6o1mK_f1"
+     ]
+    }
+   ],
+   "photos": [
+    "DdwZbU6o1mK_f2",
+    "DdwZbU6o1mK_f7",
+    "DdwZbU6o1mK_f1"
+   ],
+   "source": "DdwZbU6o1mK",
+   "date": "2026-09-25",
+   "isNew": false
+  },
+  {
+   "slug": "dver-shpon-solnechnyi-luch",
+   "cat": "doors",
+   "fabric": "veneer",
+   "name": {
+    "ru": "Дверь из натурального шпона «Солнечный луч»"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Натуральный шпон"
+   ],
+   "lead": {
+    "ru": "Двери из натурального шпона, где текстура раскрывается солнечными лучами: колоссальная ювелирная работа — шпон набран лучами из одной точки."
+   },
+   "details": [],
+   "colors": [
+    {
+     "id": "oak",
+     "name": {
+      "ru": "Натуральный шпон"
+     },
+     "hex": "#b39563",
+     "photos": [
+      "Dd0Rc3Psdqw_f2",
+      "Dd0Rc3Psdqw_f3",
+      "Dd0Rc3Psdqw_f6",
+      "DfnB5QzAtnc_f3"
+     ]
+    }
+   ],
+   "photos": [
+    "Dd0Rc3Psdqw_f2",
+    "Dd0Rc3Psdqw_f3",
+    "Dd0Rc3Psdqw_f6",
+    "DfnB5QzAtnc_f3"
+   ],
+   "source": "Dd0Rc3Psdqw",
+   "date": "2026-09-27",
+   "isNew": false
+  },
+  {
+   "slug": "dver-solnyshko",
+   "cat": "doors",
+   "fabric": "pvc",
+   "name": {
+    "ru": "Дверь с рельефом «Солнышко»"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Натуральный шпон",
+    "МДФ"
+   ],
+   "lead": {
+    "ru": "Рисунок «Солнышко»: рельефные лучи на деревянном каркасе, которые сходятся в одну точку. Изготавливаем из натурального шпона и МДФ."
+   },
+   "details": [],
+   "colors": [
+    {
+     "id": "white",
+     "name": {
+      "ru": "Белый"
+     },
+     "hex": "#eeeae2",
+     "photos": [
+      "DdDWmgqt30s_f4",
+      "DdDWmgqt30s_f2",
+      "DdDWmgqt30s_f5"
+     ]
+    }
+   ],
+   "photos": [
+    "DdDWmgqt30s_f4",
+    "DdDWmgqt30s_f2",
+    "DdDWmgqt30s_f5"
+   ],
+   "source": "DdDWmgqt30s",
+   "date": "2026-09-17",
+   "isNew": false
+  },
+  {
+   "slug": "dveri-koplanarnye",
+   "cat": "doors",
+   "fabric": "mdf",
+   "name": {
+    "ru": "Копланарные двери"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Натуральный шпон",
+    "Крашеный МДФ",
+    "Эко-шпон"
+   ],
+   "lead": {
+    "ru": "Реверсивные копланарные двери: эстетика белого цвета и идеальная геометрия — дверь и короб в одной плоскости. Современное решение для вашего интерьера."
+   },
+   "details": [
+    {
+     "ru": "Премиальный дизайн"
+    },
+    {
+     "ru": "Индивидуальные размеры"
+    },
+    {
+     "ru": "Гарантия качества"
+    }
+   ],
+   "colors": [
+    {
+     "id": "white",
+     "name": {
+      "ru": "Белый"
+     },
+     "hex": "#f1efe9",
+     "photos": [
+      "DgP73pjAtih_f4",
+      "DgP73pjAtih_f5",
+      "DgP73pjAtih_f3"
+     ]
+    }
+   ],
+   "photos": [
+    "DgP73pjAtih_f4",
+    "DgP73pjAtih_f5",
+    "DgP73pjAtih_f3"
+   ],
+   "source": "DgP73pjAtih",
+   "date": "2026-11-27",
+   "isNew": true
+  },
+  {
+   "slug": "dveri-po-dizain-proektu",
+   "cat": "doors",
+   "fabric": "mdf",
+   "name": {
+    "ru": "Двери по дизайн-проекту"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Натуральный шпон",
+    "Крашеный МДФ",
+    "Эко-шпон"
+   ],
+   "lead": {
+    "ru": "Готовая работа: 7 межкомнатных дверей для частного дома по дизайн-проекту — от цеха до готовых дверей за 9 дней."
+   },
+   "details": [
+    {
+     "ru": "7 дверей за 9 дней"
+    },
+    {
+     "ru": "Посчитаем под ваш проект"
+    }
+   ],
+   "colors": [
+    {
+     "id": "white",
+     "name": {
+      "ru": "Белый"
+     },
+     "hex": "#ecebe6",
+     "photos": [
+      "DgcvJqSg-IU_f6",
+      "DgcvJqSg-IU_f4",
+      "DgcvJqSg-IU_f5"
+     ]
+    }
+   ],
+   "photos": [
+    "DgcvJqSg-IU_f6",
+    "DgcvJqSg-IU_f4",
+    "DgcvJqSg-IU_f5"
+   ],
+   "source": "DgcvJqSg-IU",
+   "date": "2026-12-02",
+   "isNew": true
+  },
+  {
+   "slug": "dveri-bambuk",
+   "cat": "doors",
+   "fabric": "bamboo",
+   "name": {
+    "ru": "Бамбуковые двери в алюминиевом профиле"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Бамбук в алюминиевом профиле"
+   ],
+   "lead": {
+    "ru": "Стиль, прочность и современный дизайн в одном решении: элегантный внешний вид, надёжная конструкция и отличная шумоизоляция."
+   },
+   "details": [],
+   "colors": [
+    {
+     "id": "walnut",
+     "name": {
+      "ru": "Орех"
+     },
+     "hex": "#5b3d2b",
+     "photos": [
+      "DeBYxyNAO-I_f6",
+      "DeBYxyNAO-I_f2",
+      "DeBYxyNAO-I_f7"
+     ]
+    }
+   ],
+   "photos": [
+    "DeBYxyNAO-I_f6",
+    "DeBYxyNAO-I_f2",
+    "DeBYxyNAO-I_f7"
+   ],
+   "source": "DeBYxyNAO-I",
+   "date": "2026-10-02",
+   "isNew": false
+  },
+  {
+   "slug": "dver-2-9-m",
+   "cat": "doors",
+   "fabric": "mdf",
+   "name": {
+    "ru": "Дверь высотой 2,9 метра"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Натуральный шпон",
+    "Крашеный МДФ",
+    "Эко-шпон"
+   ],
+   "lead": {
+    "ru": "Высокая дверь 2,9 метра в глубоком синем цвете — любые размеры, любой дизайн, любой цвет."
+   },
+   "details": [],
+   "colors": [
+    {
+     "id": "navy",
+     "name": {
+      "ru": "Тёмно-синий"
+     },
+     "hex": "#2a2f4f",
+     "photos": [
+      "DfeyWRLAGma_f3",
+      "DfeyWRLAGma_f6",
+      "DfeyWRLAGma_f0"
+     ]
+    }
+   ],
+   "photos": [
+    "DfeyWRLAGma_f3",
+    "DfeyWRLAGma_f6",
+    "DfeyWRLAGma_f0"
+   ],
+   "source": "DfeyWRLAGma",
+   "date": "2026-11-12",
+   "isNew": false
+  },
+  {
+   "slug": "dveri-krashenye-stroy-siti",
+   "cat": "doors",
+   "fabric": "mdf",
+   "name": {
+    "ru": "Крашеные двери с аркой"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Натуральный шпон",
+    "Крашеный МДФ",
+    "Эко-шпон"
+   ],
+   "lead": {
+    "ru": "Яркие крашеные двери с фрезерованной аркой — смотрите вживую в шоуруме «Строй-Сити Арка», бутик №1."
+   },
+   "details": [],
+   "colors": [
+    {
+     "id": "red",
+     "name": {
+      "ru": "Красный и зелёный"
+     },
+     "hex": "#b5222c",
+     "photos": [
+      "Dc-NnuON951_f6",
+      "Dc-NnuON951_f2",
+      "Dc-NnuON951_f3"
+     ]
+    }
+   ],
+   "photos": [
+    "Dc-NnuON951_f6",
+    "Dc-NnuON951_f2",
+    "Dc-NnuON951_f3"
+   ],
+   "source": "Dc-NnuON951",
+   "date": "2026-09-06",
+   "isNew": false
+  },
+  {
+   "slug": "fasady-na-zakaz",
+   "cat": "furniture",
+   "fabric": "mdf",
+   "name": {
+    "ru": "Фасады на заказ"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Плёнка ПВХ",
+    "Крашеный МДФ",
+    "Натуральный шпон"
+   ],
+   "lead": {
+    "ru": "Фасады для вашего идеального интерьера: плёнки ПВХ, крашеные фасады, натуральный шпон и радиусные фасады. Красим итальянскими материалами."
+   },
+   "details": [
+    {
+     "ru": "Пишите в WhatsApp — рассчитаем стоимость"
+    }
+   ],
+   "colors": [
+    {
+     "id": "blue",
+     "name": {
+      "ru": "Любой цвет"
+     },
+     "hex": "#2f86b3",
+     "photos": [
+      "DdLryvYAa5U_f4",
+      "DdLryvYAa5U_f2",
+      "DdLryvYAa5U_f3",
+      "Dc7n7Kii9hE_f7"
+     ]
+    }
+   ],
+   "photos": [
+    "DdLryvYAa5U_f4",
+    "DdLryvYAa5U_f2",
+    "DdLryvYAa5U_f3",
+    "Dc7n7Kii9hE_f7"
+   ],
+   "source": "DdLryvYAa5U",
+   "date": "2026-09-19",
+   "isNew": false
+  },
+  {
+   "slug": "radiusnye-fasady-pvh",
+   "cat": "furniture",
+   "fabric": "pvc",
+   "name": {
+    "ru": "Радиусные фасады из плёнки ПВХ"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Плёнка ПВХ"
+   ],
+   "lead": {
+    "ru": "Сложно, но мы сделали: радиусные фасады в плёнке ПВХ — изготовление радиусных углов любых размеров в Алматы."
+   },
+   "details": [],
+   "colors": [
+    {
+     "id": "brown",
+     "name": {
+      "ru": "Шоколад"
+     },
+     "hex": "#4d3528",
+     "photos": [
+      "Ddoarp9gLqB_f6",
+      "Ddoarp9gLqB_f1",
+      "Ddoarp9gLqB_f3"
+     ]
+    }
+   ],
+   "photos": [
+    "Ddoarp9gLqB_f6",
+    "Ddoarp9gLqB_f1",
+    "Ddoarp9gLqB_f3"
+   ],
+   "source": "Ddoarp9gLqB",
+   "date": "2026-09-22",
+   "isNew": false
+  },
+  {
+   "slug": "radiusnye-ugly",
+   "cat": "furniture",
+   "fabric": "veneer",
+   "name": {
+    "ru": "Радиусные углы по вашему проекту"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Натуральный шпон",
+    "Плёнка ПВХ"
+   ],
+   "lead": {
+    "ru": "Радиусные углы любых размеров и форм — в шпоне или ПВХ под ваш дизайн-проект."
+   },
+   "details": [],
+   "colors": [
+    {
+     "id": "oak",
+     "name": {
+      "ru": "Шпон дуба"
+     },
+     "hex": "#c7a273",
+     "photos": [
+      "Dc5rN5IgGew_f3",
+      "Dc5rN5IgGew_f6",
+      "Dc5rN5IgGew_f2"
+     ]
+    }
+   ],
+   "photos": [
+    "Dc5rN5IgGew_f3",
+    "Dc5rN5IgGew_f6",
+    "Dc5rN5IgGew_f2"
+   ],
+   "source": "Dc5rN5IgGew",
+   "date": "2026-09-05",
+   "isNew": false
+  },
+  {
+   "slug": "tv-zona-radius",
+   "cat": "furniture",
+   "fabric": "veneer",
+   "name": {
+    "ru": "ТВ-зона с радиусными колоннами"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "По дизайн-проекту"
+   ],
+   "lead": {
+    "ru": "Стильная ТВ-зона по дизайн-проекту: радиусные колонны в шпоне и радиусные элементы в плёнке. Мебель вашей мечты — на заказ."
+   },
+   "details": [],
+   "colors": [
+    {
+     "id": "sand",
+     "name": {
+      "ru": "Песочный"
+     },
+     "hex": "#d8c9b3",
+     "photos": [
+      "DfKIKTpgVia_0",
+      "DfKIKTpgVia_f1"
+     ]
+    }
+   ],
+   "photos": [
+    "DfKIKTpgVia_0",
+    "DfKIKTpgVia_f1"
+   ],
+   "source": "DfKIKTpgVia",
+   "date": "2026-11-02",
+   "isNew": false
+  },
+  {
+   "slug": "metallicheskie-nozhki",
+   "cat": "furniture",
+   "fabric": "metal",
+   "name": {
+    "ru": "Металлические ножки и каркасы"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Столы",
+    "Стулья",
+    "Барные стойки",
+    "Индивидуальный проект"
+   ],
+   "lead": {
+    "ru": "Металлические ножки для столов, стульев и барных стоек — в собственном цехе под ваш размер и задачу: аккуратная сварка и порошковая покраска."
+   },
+   "details": [],
+   "colors": [
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чёрный"
+     },
+     "hex": "#1a1a1a",
+     "photos": [
+      "DdJKb8dgWBn_f5",
+      "DdJKb8dgWBn_f6",
+      "DdJKb8dgWBn_f7"
+     ]
+    }
+   ],
+   "photos": [
+    "DdJKb8dgWBn_f5",
+    "DdJKb8dgWBn_f6",
+    "DdJKb8dgWBn_f7"
+   ],
+   "source": "DdJKb8dgWBn",
+   "date": "2026-09-18",
+   "isNew": false
+  }
+ ],
+ "fabrics": {
+  "veneer": {
+   "ru": "Натуральный шпон"
+  },
+  "mdf": {
+   "ru": "Крашеный МДФ"
+  },
+  "pvc": {
+   "ru": "Плёнка ПВХ"
+  },
+  "bamboo": {
+   "ru": "Бамбук и алюминий"
+  },
+  "metal": {
+   "ru": "Металл"
+  }
+ },
+ "cats": [
+  {
+   "id": "doors",
+   "name": {
+    "ru": "Межкомнатные двери"
+   },
+   "lead": {
+    "ru": "Шпон, МДФ, скрытый монтаж"
+   },
+   "cover": "DfP7vyAPFdK_f6"
+  },
+  {
+   "id": "furniture",
+   "name": {
+    "ru": "Фасады и мебель"
+   },
+   "lead": {
+    "ru": "Фасады, радиусные элементы, металл"
+   },
+   "cover": "DdLryvYAa5U_f4"
+  }
+ ],
+ "ed": {
+  "DfP7vyAPFdK_f6": [
+   576,
+   1024
+  ],
+  "DdwZbU6o1mK_f2": [
+   720,
+   1280
+  ],
+  "Dd0Rc3Psdqw_f3": [
+   720,
+   1280
+  ],
+  "DdLryvYAa5U_f4": [
+   720,
+   1280
+  ],
+  "Ddoarp9gLqB_f6": [
+   720,
+   1280
+  ],
+  "DfKIKTpgVia_0": [
+   676,
+   1200
+  ],
+  "DdJKb8dgWBn_f7": [
+   720,
+   1280
+  ],
+  "Dc7n7Kii9hE_f2": [
+   720,
+   1280
+  ],
+  "DdY_2ENg0WH_f2": [
+   720,
+   1280
+  ],
+  "DgP73pjAtih_f4": [
+   720,
+   1280
+  ],
+  "DgcvJqSg-IU_f6": [
+   720,
+   1280
+  ],
+  "Dc-NnuON951_f6": [
+   720,
+   1280
+  ],
+  "DdDWmgqt30s_f4": [
+   720,
+   1280
+  ],
+  "Dc7n7Kii9hE_f6": [
+   720,
+   1280
+  ],
+  "DfnB5QzAtnc_f3": [
+   720,
+   1280
+  ]
+ }
+}
