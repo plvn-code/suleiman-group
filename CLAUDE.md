@@ -5,7 +5,7 @@ Client: Instagram @suleiman.group (46,7K). Bio: «Собственное про�
 Айнабулак-1, 12/2 (poster); showroom ТЦ «Строй-Сити Арка», бутик №1; опт +7 702 451 77 59 (скрытые двери от 120 000 ₸).
 Everything is made to size → the shop works as a **quote request** (`C.words`: корзина → заявка, «Расчёт по вашим размерам»).
 Brief 2026-12-02: white onebyone.ua style, photos from the last ~3 months (clean reel frames, not their text posters).
-Site: **Russian only**. Port **3074**, Chrome. Folder `~/Desktop/suleiman`. Not on GitHub/Vercel yet.
+Site: **Russian only**. Port **3074**, Chrome. Folder `~/Desktop/suleiman`. GitHub **plvn-code/suleiman-group** (public, `~/.local/bin/gh`). Vercel: vladgogal account, project **suleiman-group-kz** → https://suleiman-group-kz.vercel.app (framework nextjs, SSO off, env NEXT_PUBLIC_SITE_URL). Deploy: `vercel --global-config ~/.vercel-crm deploy --prod --yes` (or `~/Desktop/_ig/ship.sh <folder> suleiman-group suleiman-group-kz`); if the domain doesn't move, `vercel --global-config ~/.vercel-crm alias set <deployment url> suleiman-group-kz.vercel.app`. CLI deploys only; noindex until launch. Commit + push + deploy after each finished task.
 
 
 **Talk to the user in Russian.** The client section at the top of this file says who the client is, the languages and
